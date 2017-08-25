@@ -9,6 +9,6 @@
  - [Schema.org Metadata Integration Guide for EPUB 3](https://w3c.github.io/publ-cg/guides/schema-org-integration.html)
 
 ## 議事録
- - [2017年 5月4日] (EPUB-minutes-20170504.md)
- - [2017年 6月1日] (EPUB-minutes-20170601.md)
- - [2017年 6月29日] (EPUB-minutes-20170629.md)
+ - [2017年 5月4日](EPUB-minutes-20170504)
+ - [2017年 6月1日](EPUB-minutes-20170601)
+ - [2017年 6月29日](EPUB-minutes-20170629)
