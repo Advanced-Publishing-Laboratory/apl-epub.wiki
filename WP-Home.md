@@ -5,3 +5,6 @@
 
 
 ## 議事録
+
+## [Publishing@W3CニュースのGoogle翻訳](https://translate.google.co.jp/translate?hl=ja&sl=en&tl=ja&u=https%3A%2F%2Fwww.w3.org%2Fblog%2Fdpub%2F)
+
