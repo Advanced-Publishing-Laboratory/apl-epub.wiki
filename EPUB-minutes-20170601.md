@@ -8,6 +8,7 @@
 　https://w3c.github.io/publ-cg/
 - ドキュメントは、より簡単に見つかって、よりわかりやすくしていきたい
 - そのためのテクニカルスタッフの確保が課題であり、Publishing Business Groupから募集を掛けえもらうようなことも出来るだろう
+- Githubのレポジトリに、より多くの意見を上げてもらいたい。（文句でもいい）
 
 ### 教育向けタスクフォース
 - "epub for educaiton(旧edupub) "の一部（Accessibility等）は epub3.1に取り込まれたが、それ以外の部分をどうするか
