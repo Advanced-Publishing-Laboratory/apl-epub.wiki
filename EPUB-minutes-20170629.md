@@ -3,19 +3,15 @@
 
 ## 日本語要約
 ### News and Updates
-- Publishing Working Group の W3C内の公式な情報の場が出来た
-　https://www.w3.org/publishing/groups/publ-wg/
+- Publishing Working Group の W3C内の公式な情報の場が出来た　
+https://www.w3.org/publishing/groups/publ-wg/
 - こんなブログも公開されている
-
 　https://www.w3.org/blog/2017/06/bringing-publications-to-the-web-first-steps/
-
 - issue tracker はこちら
-
 　https://github.com/w3c/publ-wg/issues
-
 - イベント系は何があるか
-　TPAC Nov 6-10, 2017: https://www.w3.org/2017/11/TPAC/
-　Publishing Summit Nov 9-10, 2017: https://www.w3.org/publishing/events/summit2017
+　 TPAC Nov 6-10, 2017: https://www.w3.org/2017/11/TPAC/
+ 　Publishing Summit Nov 9-10, 2017: https://www.w3.org/publishing/events/summit2017
 
 ### EPUB for Education
 - 最新ドラフトはこちら
