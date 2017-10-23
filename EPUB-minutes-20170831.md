@@ -33,7 +33,12 @@
 5. Readium CSS
 
 * ARIA Personalization Task forceで議論があった https://www.edrlab.org/2017/08/31/the-readium-css-prototype-is-available/
-* Readium は、ユーザーとリーダのあいだ
+* Readium は、ユーザーとリーダの関係の構築について作業している https://github.com/readium/readium-css
+    * そのための作業中のCSSはこちら https://gist.github.com/JayPanoz/c5bbf0bd7e53997d3a91d9c1be44a82f
+    * https://w3c.github.io/personalization-semantics/
 
 6. Goals of the CG
 
+* Accessibility と Education でやることが沢山ある。さらに、EPUB3.1向けの、EPUBCheckも。
+* また、最近でもEPUB2のコンテンツが作られていることにショックを受けた。これは、教育（訳者注：EPUB3を教えるコンテンツ）の問題。
+* Accessibility について、Best practiceのドキュメントを作ってみる
