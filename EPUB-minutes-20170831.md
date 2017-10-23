@@ -20,10 +20,12 @@
 
 ### 3. EPUB for Education
 
-* IMS が、彼らのWGを準備している
-    * 彼らのMeetingは、LTIの統合について。もし必要ならば、W3CもLTIと3.1(訳者中：EPUB3．1？)の統合についてミーティングを持つ必要が有る。
-    * XAPI、TinCanと3．1の統合については何か効いているか？＝＞No
-* Edupubと"EPUB for ed"の区別は必要。XAPI/TinCanはEdupub
+* IMS が、彼らのWGを準備した。
+    * 彼らのMeetingは、LTIの統合について。3.1(訳者中：EPUB3．1？)での対応が必要かを見るため、ミーティングを持つ必要が有る。
+    * XAPI、TinCanを3．1でサポートすることについては何か聞いているか？＝＞No
+* Edupubと"EPUB for ed"を区別する上でわかりにくいところだが、XAPI/TinCanはEdupubに関連したものであって、"EPUB for ed"での落ち着き先はない。
+    * たとえ他の標準組織で作られた仕様であっても、EPUBと関われるようにしておく方法を作った方がいい。どこでどういった話がされているのか把握しておかないと。
+    * 分析目的の仕様はたくさんあるが、それらがどうやってEPUBを扱うかは、彼ら次第であり、EPUB for edに依存しない。
     * EPUB for ed は、3.1の profile の一つ
 
 ### 4. ISO Standardization
